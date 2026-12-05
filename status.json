@@ -1,15 +1,15 @@
 {
   "state": "ok",
   "message": "multi-source sync completed",
-  "updatedAt": "2026-12-05T01:11:04.136667Z",
+  "updatedAt": "2026-12-05T09:07:29.681913Z",
   "sources": {
     "public_pro_demo": {
       "state": "ok",
       "events": 30,
-      "mapsListed": 1912,
-      "looked": 90,
-      "added": 89,
-      "addedDust2": 20,
+      "mapsListed": 1928,
+      "looked": 16,
+      "added": 0,
+      "addedDust2": 0,
       "remaining": 0
     },
     "better_cs": {
@@ -17,7 +17,7 @@
       "added": 0
     }
   },
-  "added": 89,
+  "added": 0,
   "published": 113,
   "publishedAllMaps": 570,
   "mapCounts": {
@@ -31,6 +31,21 @@
   },
   "logos": 72,
   "errors": [
-    "rlin hltv-2400608-m2: demo URL is not labelled ancient"
+    "rlin hltv-2400597-m1: HTTP 530",
+    "rlin hltv-2400596-m1: HTTP 530",
+    "rlin hltv-2400595-m1: HTTP 530",
+    "rlin hltv-2400594-m1: HTTP 530",
+    "rlin hltv-2400592-m1: HTTP 530",
+    "rlin hltv-2400593-m1: HTTP 530",
+    "rlin hltv-2400591-m1: HTTP 530",
+    "rlin hltv-2400590-m1: HTTP 530",
+    "rlin hltv-2400589-m1: HTTP 530",
+    "rlin hltv-2400588-m1: HTTP 530",
+    "rlin hltv-2400587-m1: HTTP 530",
+    "rlin hltv-2400586-m1: HTTP 530",
+    "rlin hltv-2400585-m1: HTTP 530",
+    "rlin hltv-2400584-m1: HTTP 530",
+    "rlin hltv-2400583-m1: HTTP 530",
+    "rlin hltv-2400582-m1: HTTP 530"
   ]
 }
