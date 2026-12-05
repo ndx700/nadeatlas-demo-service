@@ -1,15 +1,15 @@
 {
   "state": "ok",
   "message": "multi-source sync completed",
-  "updatedAt": "2026-12-04T18:22:06.972688Z",
+  "updatedAt": "2026-12-05T01:11:04.136667Z",
   "sources": {
     "public_pro_demo": {
       "state": "ok",
-      "events": 28,
-      "mapsListed": 1822,
-      "looked": 0,
-      "added": 0,
-      "addedDust2": 0,
+      "events": 30,
+      "mapsListed": 1912,
+      "looked": 90,
+      "added": 89,
+      "addedDust2": 20,
       "remaining": 0
     },
     "better_cs": {
@@ -17,18 +17,20 @@
       "added": 0
     }
   },
-  "added": 0,
-  "published": 93,
-  "publishedAllMaps": 481,
+  "added": 89,
+  "published": 113,
+  "publishedAllMaps": 570,
   "mapCounts": {
-    "de_ancient": 71,
-    "de_anubis": 41,
-    "de_cache": 59,
-    "de_dust2": 93,
-    "de_inferno": 64,
-    "de_mirage": 98,
-    "de_nuke": 55
+    "de_ancient": 84,
+    "de_anubis": 48,
+    "de_cache": 71,
+    "de_dust2": 113,
+    "de_inferno": 76,
+    "de_mirage": 111,
+    "de_nuke": 67
   },
-  "logos": 69,
-  "errors": []
+  "logos": 72,
+  "errors": [
+    "rlin hltv-2400608-m2: demo URL is not labelled ancient"
+  ]
 }
