@@ -1,14 +1,14 @@
 {
   "state": "ok",
   "message": "multi-source sync completed",
-  "updatedAt": "2026-12-07T04:00:17.278751Z",
+  "updatedAt": "2026-12-07T15:03:18.106480Z",
   "sources": {
     "public_pro_demo": {
       "state": "ok",
       "events": 30,
       "mapsListed": 1928,
       "looked": 16,
-      "added": 0,
+      "added": 16,
       "addedDust2": 0,
       "remaining": 0
     },
@@ -17,35 +17,18 @@
       "added": 0
     }
   },
-  "added": 0,
+  "added": 16,
   "published": 113,
-  "publishedAllMaps": 570,
+  "publishedAllMaps": 586,
   "mapCounts": {
-    "de_ancient": 84,
-    "de_anubis": 48,
-    "de_cache": 71,
+    "de_ancient": 88,
+    "de_anubis": 49,
+    "de_cache": 75,
     "de_dust2": 113,
-    "de_inferno": 76,
-    "de_mirage": 111,
+    "de_inferno": 79,
+    "de_mirage": 115,
     "de_nuke": 67
   },
   "logos": 72,
-  "errors": [
-    "rlin hltv-2400597-m1: HTTP 530",
-    "rlin hltv-2400596-m1: HTTP 530",
-    "rlin hltv-2400595-m1: HTTP 530",
-    "rlin hltv-2400594-m1: HTTP 530",
-    "rlin hltv-2400592-m1: HTTP 530",
-    "rlin hltv-2400593-m1: HTTP 530",
-    "rlin hltv-2400591-m1: HTTP 530",
-    "rlin hltv-2400590-m1: HTTP 530",
-    "rlin hltv-2400589-m1: HTTP 530",
-    "rlin hltv-2400588-m1: HTTP 530",
-    "rlin hltv-2400587-m1: HTTP 530",
-    "rlin hltv-2400586-m1: HTTP 530",
-    "rlin hltv-2400585-m1: HTTP 530",
-    "rlin hltv-2400584-m1: HTTP 530",
-    "rlin hltv-2400583-m1: HTTP 530",
-    "rlin hltv-2400582-m1: HTTP 530"
-  ]
+  "errors": []
 }
