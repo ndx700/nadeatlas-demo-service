@@ -1,15 +1,15 @@
 {
   "state": "ok",
   "message": "multi-source sync completed",
-  "updatedAt": "2026-12-13T23:17:36.072315Z",
+  "updatedAt": "2026-12-14T10:52:52.422160Z",
   "sources": {
     "public_pro_demo": {
       "state": "ok",
-      "events": 30,
-      "mapsListed": 1928,
-      "looked": 0,
-      "added": 0,
-      "addedDust2": 0,
+      "events": 31,
+      "mapsListed": 2030,
+      "looked": 102,
+      "added": 102,
+      "addedDust2": 24,
       "remaining": 0
     },
     "better_cs": {
@@ -17,17 +17,17 @@
       "added": 0
     }
   },
-  "added": 0,
-  "published": 113,
-  "publishedAllMaps": 586,
+  "added": 102,
+  "published": 137,
+  "publishedAllMaps": 688,
   "mapCounts": {
-    "de_ancient": 88,
-    "de_anubis": 49,
-    "de_cache": 75,
-    "de_dust2": 113,
-    "de_inferno": 79,
-    "de_mirage": 115,
-    "de_nuke": 67
+    "de_ancient": 105,
+    "de_anubis": 54,
+    "de_cache": 89,
+    "de_dust2": 137,
+    "de_inferno": 91,
+    "de_mirage": 135,
+    "de_nuke": 77
   },
   "logos": 72,
   "errors": []
