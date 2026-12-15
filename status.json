@@ -1,15 +1,15 @@
 {
   "state": "ok",
   "message": "multi-source sync completed",
-  "updatedAt": "2026-12-14T10:52:52.422160Z",
+  "updatedAt": "2026-12-15T08:13:26.592295Z",
   "sources": {
     "public_pro_demo": {
       "state": "ok",
       "events": 31,
       "mapsListed": 2030,
-      "looked": 102,
-      "added": 102,
-      "addedDust2": 24,
+      "looked": 0,
+      "added": 0,
+      "addedDust2": 0,
       "remaining": 0
     },
     "better_cs": {
@@ -17,7 +17,7 @@
       "added": 0
     }
   },
-  "added": 102,
+  "added": 0,
   "published": 137,
   "publishedAllMaps": 688,
   "mapCounts": {
